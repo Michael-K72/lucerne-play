@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14191b"><title>Lucerne — Real World Simulator</title>
+<link rel="icon" href="./flag.svg">
+  <script type="module" crossorigin src="./assets/index-CQOzNZRJ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BlA5ULwN.css">
+</head>
+<body>
+<canvas id="world" aria-label="Bahnhofplatz Luzern in 3D"></canvas>
+<main id="menu">
+  <header><img src="./flag.svg" width="26" alt="Schweiz"><span>LUZERN &nbsp; / &nbsp; SCHWEIZ</span></header>
+  <div id="home">
+    <div class="overline"><i></i>REAL WORLD SIMULATOR</div>
+    <h1>LUCERNE</h1>
+    <div id="loading"><progress value="0" max="6"></progress><p id="stage">Bahnhofplatz wird geladen …</p></div>
+    <div id="actions" hidden>
+      <button id="play" class="primary">Spiel starten <span>→</span></button>
+      <button id="modes" class="link"><span>Modus</span> <b id="mode">Freies Erkunden</b> <span>›</span></button>
+      <button id="settings" class="link">Einstellungen</button>
+      <button id="help" class="link">Steuerung</button>
+    </div>
+  </div>
+  <section id="panel" hidden><button id="back" class="link">← &nbsp; Zurück</button><h2></h2>
+    <div id="set" hidden>
+      <label>Grafik<select id="quality"><option>Low</option><option>Medium</option><option>High</option><option>Ultra</option><option>Cinematic</option></select></label>
+      <label>Licht<select id="day"><option>Nachmittag</option><option>Abend</option><option>Nacht</option><option>Tagesverlauf</option></select></label>
+      <label>Wetter<select id="weather"><option>Trocken</option><option>Regen</option></select></label>
+      <label>Lautstärke<input id="volume" type="range" min="0" max="100"></label>
+      <label>Maus<input id="sensitivity" type="range" min="25" max="200"></label>
+      <label>Lenkung<input id="steering" type="range" min="50" max="120"></label>
+      <label>FPS anzeigen<input id="fps" type="checkbox"></label>
+      <button id="reset" class="link">Figur und Auto zurücksetzen</button>
+    </div>
+    <div id="controls" hidden>
+      <div><kbd>W A S D</kbd>Bewegen und fahren</div>
+      <div><kbd>Maus</kbd>Umsehen · Ziehen oder klicken</div>
+      <div><kbd>Shift / Strg</kbd>Sprinten / Gehen</div>
+      <div><kbd>Leertaste</kbd>Springen oder Handbremse</div>
+      <div><kbd>F</kbd>Ein- und aussteigen</div>
+      <div><kbd>V / C</kbd>Perspektive / Autokamera</div>
+      <div><kbd>M</kbd>Karte</div>
+      <div><kbd>P</kbd>Freie Kamera · Q / E Höhe</div>
+      <div><kbd>L / R</kbd>Licht / Zurücksetzen</div>
+      <div><kbd>Esc</kbd>Pause</div>
+    </div>
+    <div id="choose" hidden><button>Freies Erkunden</button><button>Fahren</button><button>Freie Kamera</button></div>
+    <div id="credits" hidden></div>
+  </section>
+  <footer><button id="source">Geodaten © swisstopo</button><span>BAHNHOFPLATZ &nbsp; / &nbsp; 435.9 M</span></footer>
+</main>
+<div id="hud" hidden>
+  <div id="loc"><img src="./flag.svg" width="19" alt=""><b id="where">Bahnhofplatz</b><span id="counter"></span></div>
+  <div id="nav"><canvas id="map" width="640" height="640"></canvas><div>© swisstopo</div></div>
+  <div id="prompt"></div>
+  <div id="speed" hidden><b id="km">0</b> KM/H <span id="gear">1</span></div>
+  <button id="pause" title="Pause">Ⅱ</button>
+  <div id="touch"><button data-key="KeyW">↑</button><button data-key="KeyA">←</button><button data-key="KeyS">↓</button><button data-key="KeyD">→</button><button data-key="KeyF">F</button><button data-key="Space">␣</button><button data-key="KeyV">V</button></div>
+</div>
+<button id="full" aria-label="Vollbild" title="Vollbild"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15"/></svg></button>
+</body></html>

@@ -1,0 +1,5 @@
+LUCERNE – Real World Simulator
+Original architecture, environment and vehicle studies. No affiliation with the manufacturers or transport operators.
+Geodata © swisstopo. See Quellen in the menu for the complete attribution.
+Materials and sky CC0 via https://polyhaven.com/a/asphalt_02, https://polyhaven.com/a/floor_pavement, https://polyhaven.com/a/kloppenheim_05
+Three.js MIT licence included in THREE-LICENSE.txt.
